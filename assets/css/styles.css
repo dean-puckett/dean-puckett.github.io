@@ -35,7 +35,7 @@
   --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 10px 30px rgba(0, 0, 0, .25);
   color-scheme: dark;
 }
-:root,
+:where(:root),
 [data-scheme="forest"] {
   --bg: #f3f4ef;
   --surface: #ffffff;
@@ -317,10 +317,15 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
 .spec div + div { border-left: 1px solid var(--line); }
 .spec dt { font-size: 13px; color: var(--muted); }
 .spec dd { margin: 2px 0 0; font-weight: 600; font-size: 15px; line-height: 1.4; }
+.spec .full { grid-column: 1 / -1; }
+.spec .full + div { border-left: 0; }
+.spec.has-assoc div:not(.full) { border-top: 1px solid var(--line); }
 @media (max-width: 820px) {
   .spec { grid-template-columns: 1fr 1fr; }
   .spec div:nth-child(3) { border-left: 0; }
   .spec div:nth-child(n+3) { border-top: 1px solid var(--line); }
+  .spec.has-assoc div:nth-child(3) { border-left: 1px solid var(--line); }
+  .spec.has-assoc div:nth-child(4) { border-left: 0; }
 }
 .project .tags { margin-top: 20px; }
 

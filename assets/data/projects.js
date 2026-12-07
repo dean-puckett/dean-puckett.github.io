@@ -13,9 +13,9 @@ window.SITE = {
   // Shows the scheme picker in the corner. Turn off once you've chosen.
   showThemePicker: true,
 
-  headline: "Mechanical engineering student at ASU who designs, analyzes, and builds hardware.",
+  headline: "Mechanical engineering student at ASU building hardware that makes a difference.",
   intro:
-    "I'm a senior at Arizona State University in the accelerated B.S.E./M.S. program. My work spans fluid systems analysis for a student Hall Effect thruster, assistive devices built for real users, and research that puts CFD data into virtual reality.",
+    "I'm a senior at Arizona State University in the accelerated master's 4+1 program in Mechanical Engineering. My work spans from fluid systems analysis for a student-built Hall Effect thruster to traveling to South Africa to deliver an attachable electric wheel for children in wheelchairs with cerebral palsy. I enjoy doing impactful work and giving back to my community by positively influencing others through my engineering expertise.",
 
   facts: [
     { label: "GPA", value: "4.0" },
@@ -25,8 +25,8 @@ window.SITE = {
   ],
 
   about: [
-    "I grew up in the South Bay around helicopters, air shows, and family members who fly, so aerospace has been the goal for a long time. Right now that means propulsion: I run the fluids analysis for the Xenon feed system on ASU's student Hall Effect thruster.",
-    "I like being the one holding the parts, not just drawing them. I learned CNC machining and the metal shop at ASU's Chandler Innovation Center, and I own a Bambu Lab 3D printer that I use constantly at home. Outside of engineering I play guitar, golf, hike, and play beach volleyball."
+    "I grew up in the South Bay around helicopters, air shows, and family members who fly, and that is what got me into engineering. What I want most is to do work that means something to someone, whether that's a Xenon feed system for a student Hall Effect thruster or an electric wheel that lets a child drive their own wheelchair.",
+    "I like being the one holding the parts, not just drawing them. I learned CNC machining and the metal shop at ASU's Chandler Innovation Center, and I own a Bambu Lab 3D printer that I use constantly at home. Outside of engineering, I play guitar, hike, play beach volleyball, and love swimming in the ocean!"
   ],
 
   skills: [
@@ -73,7 +73,8 @@ window.PROJECTS = [
     category: "team",
     org: "Experimental Propulsion Club, ASU",
     role: "Propulsion Team Member",
-    dates: "January 2026 to present",
+    assoc: "Arizona State University",
+    dates: "January 2026 to December 2026",
     location: "Tempe, Arizona",
     type: "Student electric propulsion development",
     tags: ["Fluid systems", "MATLAB", "Excel", "SOLIDWORKS", "Tolerancing"],
@@ -116,6 +117,7 @@ window.PROJECTS = [
     category: "team",
     org: "EPICS, ASU",
     role: "Prototyping Lead",
+    assoc: "EPICS, Arizona State University",
     dates: "January 2026 to May 2026",
     location: "Tempe, Arizona",
     type: "Assistive technology design project",
@@ -154,6 +156,7 @@ window.PROJECTS = [
     category: "team",
     org: "EPICS, ASU",
     role: "Mechanical Research Lead",
+    assoc: "EPICS, Arizona State University",
     dates: "January 2024 to December 2024",
     location: "Tempe, Arizona and Johannesburg, South Africa",
     type: "Humanitarian engineering",
@@ -185,11 +188,12 @@ window.PROJECTS = [
   {
     slug: "furi-vr-cfd",
     title: "Virtual Reality Visualization of CFD Data",
-    shortTitle: "FURI Research",
+    shortTitle: "Undergraduate CFD Research",
     blurb: "Research that puts layered CFD velocity data into virtual reality so 3D flow is easier to read. I automated the VisIt runs in Python and built the VR scene in Unity.",
     category: "research",
     org: "Fulton Undergraduate Research Initiative, ASU",
     role: "Undergraduate Researcher, mentor Dr. Mohamed Kasbaoui (SEMTE)",
+    assoc: "Fulton Undergraduate Research Initiative (FURI), Arizona State University",
     dates: "January 2025 to May 2025",
     location: "Tempe, Arizona",
     type: "Undergraduate research",
@@ -223,12 +227,13 @@ window.PROJECTS = [
     blurb: "A finite element study of how a charring heat shield material expands, shrinks and builds stress as it burns. I built the thermomechanical model in ANSYS that turned the team's temperature and charring results into displacement and stress.",
     category: "course",
     org: "MAE 520 Stress Analysis, ASU",
-    role: "Thermomechanical modeling (team of 4)",
+    role: "Team Member",
+    assoc: "Stress Analysis Graduate Course Final Project, Arizona State University",
     dates: "November 2026 to December 2026",
     location: "Tempe, Arizona",
     type: "Graduate finite element analysis project",
     tags: ["ANSYS Mechanical", "APDL", "Finite element analysis", "Thermal-structural coupling", "Python"],
-    cover: { src: "assets/img/h41n-stress-contour", pos: "85% 30%" },
+    cover: { src: "assets/img/h41n-schematic", pos: "50% 50%" },
     keyFigure: { value: "248 MPa", label: "Peak tensile stress, 20 s into heating, near the surface where cracks would start" },
     summary:
       "Heat shields like Orion's protect a spacecraft by charring: the resin breaks down, gives off gas and leaves a lighter char behind. That same process changes how the material expands and shrinks, which is what eventually cracks it. Our team modeled the H41N benchmark from Zhang, Behera and Madenci, a 30 mm bar heated at 279.7 kW/m² for 600 s, to see how charring changes the stress in the material before it cracks.",
@@ -251,7 +256,8 @@ window.PROJECTS = [
       { type: "image", src: "assets/img/h41n-fronts", caption: "The shrinking char layer and the expanding zone beneath it move deeper over time", wide: true },
       { type: "image", src: "assets/img/h41n-coupling", caption: "One-way coupling chain from heat flux to stress", wide: true }
     ],
-    docs: [{ label: "Individual project report (PDF)", href: "assets/docs/Puckett_MAE520_H41N_Thermomechanical_Report.pdf" }]
+    docs: [{ label: "Individual project report (PDF)", href: "assets/docs/Puckett_MAE520_H41N_Thermomechanical_Report.pdf" },
+      { label: "Final presentation slides (PDF)", href: "assets/docs/MAE520_Group1_H41N_Final_Presentation.pdf" }]
   },
   {
     slug: "swing-arm-desk-lamp",
@@ -261,6 +267,7 @@ window.PROJECTS = [
     category: "team",
     org: "MEE 342, Principles of Mechanical Design, ASU",
     role: "Team member (Team Light Work)",
+    assoc: "Principles of Mechanical Design Semester Project, Arizona State University",
     dates: "January 2026 to May 2026",
     location: "Tempe, Arizona",
     type: "Semester design project",
@@ -278,9 +285,9 @@ window.PROJECTS = [
     outcome:
       "A working lamp that holds position. Next iteration: adjustable spring pegs and a ball-and-socket head joint with a tightening screw.",
     learned:
-      "The analysis has to match the materials you actually build with.",
+      "We designed and analyzed the lamp for 6061 aluminum, then built the prototype from PLA and MDF, and springs sized for aluminum bent the lighter arms past 180 degrees. Analysis only holds up if it uses the materials the part is actually made from, so a prototype in a different material needs its own check.",
     media: [
-      { type: "image", src: "assets/img/lamp-prototype", caption: "The finished prototype next to the team poster" },
+      { type: "image", src: "assets/img/lamp-prototype", caption: "The finished prototype next to the team poster at the Final Presentation Showcase" },
       { type: "image", src: "assets/img/lamp-poster", caption: "Team Light Work project poster", wide: true }
     ],
     docs: [
@@ -295,6 +302,7 @@ window.PROJECTS = [
     category: "course",
     org: "MAE 214 (SOLIDWORKS), ASU",
     role: "Student Design Engineer (hypothetical client: Mercedes-Benz USA)",
+    assoc: "Intro to SOLIDWORKS Final Project, Arizona State University",
     dates: "November 2024 to December 2024",
     location: "Tempe, Arizona",
     type: "CAD modeling and engineering drafting",
@@ -327,6 +335,7 @@ window.PROJECTS = [
     category: "course",
     org: "Arizona State University",
     role: "Team Lead",
+    assoc: "Dynamics Team Project, Arizona State University",
     dates: "January 2025 to March 2025",
     location: "Tempe, Arizona",
     type: "Applied mechanics and sensor design",
@@ -359,6 +368,7 @@ window.PROJECTS = [
     category: "course",
     org: "Arizona State University",
     role: "Team Lead",
+    assoc: "Intro to Engineering Final Project, Arizona State University",
     dates: "August 2023 to December 2023",
     location: "Tempe, Arizona",
     type: "Mechatronics and systems integration",
@@ -418,6 +428,7 @@ window.PROJECTS = [
     category: "research",
     org: "Grand Challenges Scholars Program, ASU",
     role: "Project Lead",
+    assoc: "Grand Challenges for Engineering Final Project, Arizona State University",
     dates: "August 2023 to December 2023",
     location: "Tempe, Arizona",
     type: "Engineering research concept",
@@ -447,6 +458,7 @@ window.PROJECTS = [
     category: "highschool",
     org: "Palos Verdes Institute of Technology",
     role: "Team Lead and Project Manager",
+    assoc: "Palos Verdes Institute of Technology (PViT), PVHS",
     dates: "August 2021 to May 2022",
     location: "Palos Verdes Peninsula, California",
     type: "Competitive robotics",

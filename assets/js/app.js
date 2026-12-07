@@ -85,7 +85,7 @@
         (p.blurb ? '<div class="face back"><p>' + esc(p.blurb) + '</p><span class="more">View project<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></span></div>' : "") +
       "</div>" +
       "<h3>" + esc(p.shortTitle || p.title) + "</h3>" +
-      '<p class="meta"><span>' + esc(p.role) + "</span><span>" + esc(p.dates) + "</span></p>" +
+      '<p class="meta"><span>' + esc(p.role) + "</span>" + (p.assoc ? '<span class="assoc">' + esc(p.assoc) + "</span>" : "") + "<span>" + esc(p.dates) + "</span></p>" +
       "</a>";
   }
 
@@ -202,7 +202,9 @@
           '<p class="org">' + esc(p.org) + "</p>" +
           "<h1>" + esc(p.title) + "</h1>" +
         "</header>" +
-        '<dl class="spec">' + spec.map(function (r) { return "<div><dt>" + r[0] + "</dt><dd>" + esc(r[1]) + "</dd></div>"; }).join("") + "</dl>" +
+        '<dl class="spec' + (p.assoc ? " has-assoc" : "") + '">' +
+          (p.assoc ? '<div class="full"><dt>Associated with</dt><dd>' + esc(p.assoc) + "</dd></div>" : "") +
+          spec.map(function (r) { return "<div><dt>" + r[0] + "</dt><dd>" + esc(r[1]) + "</dd></div>"; }).join("") + "</dl>" +
         '<ul class="tags">' + p.tags.map(function (t) { return "<li>" + esc(t) + "</li>"; }).join("") + "</ul>" +
         '<div class="project-body">' +
           '<div class="copy">' +
