@@ -161,7 +161,7 @@ h1, h2, h3 { margin: 0; line-height: 1.1; font-weight: 700; }
   margin-top: 28px; max-width: 34ch;
   font-size: clamp(20px, 2.2vw, 26px); line-height: 1.35; font-weight: 500;
 }
-.hero .intro { margin-top: 18px; max-width: 54ch; font-size: clamp(17px, 1.5vw, 19px); line-height: 1.55; color: color-mix(in srgb, var(--ink) 78%, var(--muted)); }
+.hero .intro { margin-top: 16px; max-width: 80ch; color: var(--muted); }
 .hero .cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
 .hero .bg-text { background: color-mix(in srgb, var(--bg) 70%, transparent); box-decoration-break: clone; -webkit-box-decoration-break: clone; }
 .facts {
