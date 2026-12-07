@@ -49,9 +49,9 @@
     var el = document.createElement("div");
     el.className = "theme-picker";
     el.setAttribute("role", "group");
-    el.setAttribute("aria-label", "Color scheme");
-    el.innerHTML = '<span>Scheme</span>' + THEMES.map(function (t) {
-      return '<button type="button" data-theme="' + t.id + '" title="' + t.name + '" aria-label="' + t.name + ' color scheme"><span style="background:' + t.swatch + '"></span></button>';
+    el.setAttribute("aria-label", "Theme");
+    el.innerHTML = '<span>Theme</span>' + THEMES.map(function (t) {
+      return '<button type="button" data-theme="' + t.id + '" title="' + t.name + '" aria-label="' + t.name + ' theme"><span style="background:' + t.swatch + '"></span></button>';
     }).join("");
     el.addEventListener("click", function (e) {
       var b = e.target.closest("button"); if (!b) return;
