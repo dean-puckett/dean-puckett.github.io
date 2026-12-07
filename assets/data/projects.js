@@ -217,6 +217,43 @@ window.PROJECTS = [
     ]
   },
   {
+    slug: "charring-heat-shield-fea",
+    title: "Thermal Stress Model of a Charring Heat Shield (H41N)",
+    shortTitle: "Charring Heat Shield FEA",
+    blurb: "A finite element study of how a charring heat shield material expands, shrinks and builds stress as it burns. I built the thermomechanical model in ANSYS that turned the team's temperature and charring results into displacement and stress.",
+    category: "course",
+    org: "MAE 520 Stress Analysis, ASU",
+    role: "Thermomechanical modeling (team of 4)",
+    dates: "November 2026 to December 2026",
+    location: "Tempe, Arizona",
+    type: "Graduate finite element analysis project",
+    tags: ["ANSYS Mechanical", "APDL", "Finite element analysis", "Thermal-structural coupling", "Python"],
+    cover: { src: "assets/img/h41n-stress-contour", pos: "85% 30%" },
+    keyFigure: { value: "248 MPa", label: "Peak tensile stress, 20 s into heating, near the surface where cracks would start" },
+    summary:
+      "Heat shields like Orion's protect a spacecraft by charring: the resin breaks down, gives off gas and leaves a lighter char behind. That same process changes how the material expands and shrinks, which is what eventually cracks it. Our team modeled the H41N benchmark from Zhang, Behera and Madenci, a 30 mm bar heated at 279.7 kW/m² for 600 s, to see how charring changes the stress in the material before it cracks.",
+    did: [
+      "Built the thermomechanical half of the project: a one-way coupling from our ANSYS transient thermal model into a Static Structural analysis at 20 points in time.",
+      "Wrote APDL scripts that pass each layer's density out of the thermal solve and give all 120 layers their own material, so each one expands with heat and shrinks as it chars, exactly as the paper's equations describe.",
+      "Ran a coupled case and a conventional case that ignores charring, and checked the model against independent Python calculations within 0.6%.",
+      "Designed the team's presentation layout and slide templates, and presented the thermomechanical results."
+    ],
+    outcome:
+      "Charring flips the answer. With it, the heated surface ends at −13.7% strain and pulls back 1.09 mm. A conventional analysis predicts +8.9% and 1.45 mm of expansion. Stress peaks at 248 MPa only 20 s in, when a thin char layer is shrinking on top of material that is still expanding. That points a future fracture model at the heated surface, early in the heating.",
+    learned:
+      "Stress comes from mismatch, not from strain itself. A layer that shrinks freely carries no load; it's the neighbor holding it back that creates the stress. I also learned how to get data between ANSYS analyses when the software won't pass it on its own, and to prove a model is right before trusting a single contour plot.",
+    media: [
+      { type: "image", src: "assets/img/h41n-strain", caption: "Strain at the heated surface: expansion wins for about 10 s, then pyrolysis shrinkage and the char's negative expansion coefficient take over", wide: true },
+      { type: "image", src: "assets/img/h41n-stress", caption: "Maximum principal stress over time, peaking at 248 MPa at 20 s" },
+      { type: "image", src: "assets/img/h41n-displacement", caption: "Heated-face displacement: −1.09 mm with charring vs. +1.45 mm without" },
+      { type: "image", src: "assets/img/h41n-stress-contour", caption: "ANSYS maximum principal stress at t = 20 s (deformation exaggerated)" },
+      { type: "image", src: "assets/img/h41n-deformation-contour", caption: "ANSYS axial deformation at t = 600 s: the heated end pulls down while the middle still rises" },
+      { type: "image", src: "assets/img/h41n-fronts", caption: "The shrinking char layer and the expanding zone beneath it move deeper over time", wide: true },
+      { type: "image", src: "assets/img/h41n-coupling", caption: "One-way coupling chain from heat flux to stress", wide: true }
+    ],
+    docs: [{ label: "Individual project report (PDF)", href: "assets/docs/Puckett_MAE520_H41N_Thermomechanical_Report.pdf" }]
+  },
+  {
     slug: "swing-arm-desk-lamp",
     title: "Swing Arm Desk Lamp",
     shortTitle: "Team Light Work",
