@@ -102,7 +102,7 @@
           '<div class="cta"><a class="btn" href="#work">See my work</a><a class="btn ghost" href="' + esc(c.resume) + '" download>' + icon.download + "Download resume</a></div>" +
           '<dl class="facts">' + SITE.facts.map(function (f) { return "<div><dt>" + esc(f.label) + "</dt><dd>" + esc(f.value) + "</dd></div>"; }).join("") + "</dl>" +
         "</div>" +
-        '<p class="flow-note">Flow past a cylinder. Move your cursor to steer it.</p>' +
+        '<p class="flow-note">Isotherms of a drifting temperature field. Move your cursor to add heat.</p>' +
       "</section>" +
 
       '<section class="block" id="work" aria-labelledby="work-h">' +
@@ -165,7 +165,7 @@
     if (activeFilter !== "all") setFilter();
 
     if (flow) flow.stop();
-    flow = window.startFlow ? window.startFlow(app.querySelector(".hero canvas")) : null;
+    flow = window.startBackground ? window.startBackground(app.querySelector(".hero canvas")) : null;
     observeReveals();
   }
 

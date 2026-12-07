@@ -10,7 +10,7 @@ file, add media, check the result, then commit and push.
 - `assets/data/projects.js` **all content**: site info (`SITE`), filter
   categories (`CATEGORIES`) and every project (`PROJECTS`). Most changes happen here.
 - `assets/js/app.js` renders the home page and project pages (hash routes like `#project-<slug>`).
-- `assets/js/flow.js` hero background animation (potential flow past a cylinder).
+- `assets/js/isotherms.js` hero background animation (drifting isotherms, cursor adds heat).
 - `assets/css/styles.css` styles and the four color schemes (`forest` default and first in the picker, then `xenon`, `plume`, `blueprint`).
 - `assets/img/` images as `name.webp` (max 1800 px) + `name-sm.webp` (max 760 px).
 - `assets/video/` H.264 MP4s (720 px wide) + a `.jpg` poster frame each.
